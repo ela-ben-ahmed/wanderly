@@ -1,0 +1,73 @@
+:root {
+  --bg: #f5efe6;
+  --card: #fffaf2;
+  --line: #e3d5c0;
+  --brown: #8b6b4a;
+  --brown-dark: #5c4430;
+}
+#app {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--brown-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.page {
+  flex: 1;
+  background: var(--bg);
+}
+.nav-beige {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: var(--brown-dark) !important;
+}
+.nav-beige .nav-link {
+  color: var(--brown) !important;
+  font-weight: 600;
+}
+.nav-beige .nav-link:hover,
+.nav-beige .router-link-exact-active {
+  color: var(--brown-dark) !important;
+  text-decoration: underline;
+}
+.footer-beige {
+  background: #e9dcc7;
+  color: var(--brown-dark);
+}
+.card-beige {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.card-beige:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(92, 68, 48, 0.18);
+}
+.card-beige img {
+  height: 210px;
+  object-fit: cover;
+  width: 100%;
+  background: #e3d5c0;
+}
+.btn-brown {
+  background: var(--brown);
+  color: #fff;
+  border: none;
+}
+.btn-brown:hover {
+  background: var(--brown-dark);
+  color: #fff;
+}
+.form-control,
+.form-select {
+  background: #fffdf8;
+  border-color: var(--line);
+}
