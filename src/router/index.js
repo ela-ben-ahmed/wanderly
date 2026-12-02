@@ -8,10 +8,11 @@ const routes = [
     name: 'destinations',
     component: () => import('../views/Destinations.vue'),
   },
+  { path: '/featured', name: 'featured', redirect: '/trip/santorini' },
   {
-    path: '/featured',
-    name: 'featured',
-    component: () => import('../views/FeaturedTrip.vue'),
+    path: '/trip/:slug',
+    name: 'trip',
+    component: () => import('../views/TripDetail.vue'),
   },
   {
     path: '/booking',
